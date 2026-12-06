@@ -16,3 +16,5 @@ Tools: Python, Pandas, NumPy, Matplotlib, Seaborn and scikit-learn.
 ## Data attribution and license
 
 The eight CSV files come from the [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/olistbr/brazilian-ecommerce), published by Olist on Kaggle under the [Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-nc-sa/4.0/). The CSVs are included for this noncommercial academic project. Keep them alongside the notebook and run its cells in order. The analysis does not use the geolocation CSV.
+
+## IS507E – Programming for Data Analytics · Group Project Team: Florencia Delgado, Clay Gutierrez, Humberto Mondragon, Patricio Villalobos
