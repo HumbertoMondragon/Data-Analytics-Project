@@ -1,9 +1,13 @@
-# Data-Analytics-Project
-From Idea to Impact: 5 Steps to Build and Share Your Programming for Data Analytics Project
+# Olist E-Commerce: Prioritizing Orders at Risk of Low Reviews
 
--Define the problem. Every good project starts with a question. Choose a topic that matters to you. Frame a clear problem statement and set your objectives.
--Find your data on Kaggle. Explore Kaggle to find a dataset that fits your question. Download it and check its quality and licence. It becomes your real-world case study.
--Code in Google Colab. Use Python to clean, explore and visualise the data. Build your graphs and models, then interpret what the results really mean.
--Publish on GitHub. Once the project is ready, store it in a well-organised repository. Include your notebook and a clear README, so anyone can understand and reproduce your work.
--Share on LinkedIn. Present your key insights with a visual and link to your GitHub repository. Your project then becomes part of your professional portfolio.
--From reflection to publication: a data science project is only complete when others can see it. As we say in French, « Le savoir-faire, il faut le faire savoir. » Know-how must be made known.
+This group project explores whether information available at delivery can help prioritize orders at risk of a subsequent low customer review.
+
+Using eight Olist datasets, we built an analytical sample of 91,056 eligible orders, handled missing values and multiple records per order, and compared Logistic Regression with Random Forest using separate training, validation and test sets.
+
+The selected model identified 683 low-review orders within the highest-scoring 10% of the test sample, achieving 37.5% precision, 21.2% recall and a lift of 2.12 over random selection.
+
+This is an academic analysis with moderate predictive performance. Results apply to the selected historical sample and do not establish causality or demonstrate the impact of a customer-support intervention.
+
+Tools: Python, Pandas, NumPy, Matplotlib, Seaborn and scikit-learn.
+
+[Notebook](BrazilianE_Commerce.ipynb) · [Olist dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
