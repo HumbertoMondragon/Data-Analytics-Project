@@ -1,6 +1,6 @@
 # Olist E-Commerce: Prioritizing Orders at Risk of Low Reviews
 
-This group project explores whether information available at delivery can help prioritize orders at risk of a subsequent low customer review.
+This is a project for the subject Programming for Data Analytics at Rennes School of Business. It explores whether information available at delivery can help prioritize orders at risk of a subsequent low customer review.
 
 Using eight Olist datasets, we built an analytical sample of 91,056 eligible orders, handled missing values and multiple records per order, and compared Logistic Regression with Random Forest using separate training, validation and test sets.
 
@@ -17,4 +17,8 @@ Tools: Python, Pandas, NumPy, Matplotlib, Seaborn and scikit-learn.
 
 The eight CSV files come from the [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/olistbr/brazilian-ecommerce), published by Olist on Kaggle under the [Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-nc-sa/4.0/). The CSVs are included for this noncommercial academic project. Keep them alongside the notebook and run its cells in order. The analysis does not use the geolocation CSV.
 
-## IS507E – Programming for Data Analytics · Group Project Team: Florencia Delgado, Clay Gutierrez, Humberto Mondragon, Patricio Villalobos
+## Group Project Team members 
+*   **[Florencia Delgado](https://github.com/florencia-delgado)** 
+*   **[Clay Gutierrez](https://github.com/Clay2605293)**   
+*   **[Humberto Mondragon](https://github.com/HumbertoMondragon)**
+*   **[Patricio Villalobos](https://github.com/PatoLeonV)**    
